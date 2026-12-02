@@ -12,7 +12,8 @@ dist/
 build/
 
 # Generated Prisma Client
-backend/generated/
+backend/src/generated/
+src/generated/
 
 # Logs
 *.log
